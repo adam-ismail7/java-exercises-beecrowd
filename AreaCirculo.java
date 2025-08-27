@@ -6,7 +6,7 @@ public class AreaCirculo {
         double R = sc.nextDouble();
         double n = 3.14159;
         double A = (n * (R*R));
-        System.out.printf("%,4f%e", A);
+        System.out.printf("%,4f", A);
         sc.close();
     }
 }
