@@ -1,0 +1,20 @@
+import java.util.*;
+import java.io.IOException;
+
+public class Salary_with_Bonus {
+    public static void main (String [] args) throws IOException {
+        Scanner sc = new Scanner(System.in);
+        
+        String nome = sc.next();
+    
+        double salario = sc.nextDouble();
+        double total_vendido_funcionario = sc.nextDouble();
+        double bonus = (total_vendido_funcionario * 0.15);
+        double salario_com_bonus = salario + bonus;
+
+        System.out.println(nome);
+        System.out.printf("TOTAL = R$ %.2f\n", salario_com_bonus);
+
+        sc.close();
+    }
+}
